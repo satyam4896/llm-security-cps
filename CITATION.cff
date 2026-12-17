@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference this companion repository, please cite it separately from the submitted survey manuscript."
+title: "LLM Security in Cyber-Physical Systems: Research Companion"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Satyam
+repository-code: "https://github.com/satyam4896/llm-security-cps"
+abstract: "Public research overview, curated reading list, proposed evaluation roadmap and offline educational policy-validation example. The associated survey manuscript is not included."
